@@ -1,6 +1,6 @@
 <p align="center">
   <h1 align="center">UWTSD Esports Society</h1>
-  <p align="center">Official documentation for Dewi and Owain — the society's custom Discord bots</p>
+  <p align="center">Official documentation for Dewi and Owain, the society's custom Discord bots</p>
 </p>
 
 <p align="center">
@@ -13,10 +13,10 @@
 
 ## The Bots
 
-### Dewi — Server Management
+### Dewi: Server Management
 Named after the Boston Dynamics Dewi robot dog living in the Robotics Lab at UWTSD Swansea. Handles verification, moderation, announcements, free game alerts, and in-character interactions.
 
-### Owain — Esports Operations
+### Owain: Esports Operations
 Named after the Boston Dynamics Owain humanoid robot. Handles rank tracking, player registration, team management, tournaments, events, VOD review, and statistics.
 
 ## Full Documentation
@@ -33,10 +33,10 @@ Named after the Boston Dynamics Owain humanoid robot. Handles rank tracking, pla
 
 ## Ownership & Continuity Policy
 
-Both bots were designed, built, and are maintained solely by **Barney** — President of UWTSD Esports Society at the time of creation.
+Both bots were designed, built, and are maintained solely by **Barney**: President of UWTSD Esports Society at the time of creation.
 
 - **Ownership** remains with Barney at all times. This does not transfer as part of any society handover.
-- Incoming leadership is welcome to continue using both bots — they will simply continue to run as they always have.
+- Incoming leadership is welcome to continue using both bots, they will simply continue to run as they always have.
 - Access credentials, hosting, and codebases are not part of the society's assets.
 - **Neither bot is included in the society handover. Full stop.**
 
